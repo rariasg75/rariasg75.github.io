@@ -56,6 +56,8 @@
     "iCloud Drive sync",
     "Import PDFs and write on them",
     "Export to PDF and PNG",
+      "Emoji, mark and label stickers",
+      "Search in your handwriting",
     "No accounts or ads"
   ],
   "author": {
@@ -132,7 +134,7 @@
       </div>
       <div class="gallery">
         <figure class="ipad">
-          <img src="img/ipad-note.jpg" width="900" height="1200" alt="A biology note on iPad, with a hand-drawn diagram of a cell and the toolbar" loading="lazy">
+          <img src="img/ipad-note.jpg" width="900" height="1200" alt="A biology note on iPad, with a hand-drawn diagram of a cell and the Apple Pencil palette" loading="lazy">
           <figcaption><b>iPad</b>Write and draw on the page.</figcaption>
         </figure>
         <figure class="mac">
@@ -140,7 +142,7 @@
           <figcaption><b>Mac</b>Notebooks with covers, favourites and tags on Home.</figcaption>
         </figure>
         <figure class="iphone">
-          <img src="img/iphone-note.jpg" width="598" height="1300" alt="A note about a trip to Lisbon on iPhone, with a checklist and the colour bar open" loading="lazy">
+          <img src="img/iphone-note.jpg" width="598" height="1300" alt="A note about a trip to Lisbon on iPhone, with a handwritten checklist and plan" loading="lazy">
           <figcaption><b>iPhone</b>Your notes, always with you.</figcaption>
         </figure>
       </div>
@@ -158,7 +160,7 @@
         <article class="book" style="--cover: var(--c1)">
           <span class="label">Write</span>
           <h3>Natural handwriting</h3>
-          <p>Pen, highlighter and laser pointer. With Apple Pencil, your palm leaves no marks and your finger moves the page.</p>
+          <p>Pen, pencil and marker in every colour. With Apple Pencil, your palm leaves no marks and your finger moves the page. And your handwriting can turn into text.</p>
         </article>
         <article class="book" style="--cover: var(--c2)">
           <span class="label">Notebooks</span>
@@ -173,32 +175,32 @@
         <article class="book" style="--cover: var(--c4)">
           <span class="label">iCloud</span>
           <h3>The same notes everywhere</h3>
-          <p>Choose an iCloud Drive folder and your notes appear on iPad, iPhone and Mac. If you edit a note in two places, you keep both versions.</p>
+          <p>With iCloud Drive, your notes appear on iPad, iPhone and Mac. If you edit a note in two places, you lose neither version: you choose which to keep.</p>
         </article>
         <article class="book" style="--cover: var(--c5)">
           <span class="label">PDF</span>
           <h3>PDFs, images and text</h3>
-          <p>Import a PDF and write on it, insert photos and crop them, and add text wherever you tap on the page.</p>
+          <p>Import a PDF and write on it, insert photos and add text boxes with bold, colours and lists.</p>
         </article>
         <article class="book" style="--cover: var(--c6)">
           <span class="label">Tools</span>
           <h3>Shapes, zoom and stickers</h3>
-          <p>Shapes straighten themselves, the zoom window lets you write large, and what you use most can be saved as a sticker.</p>
+          <p>Shapes straighten themselves, the zoom window lets you write large, and there are stickers: emoji, stars, checkboxes and labels.</p>
         </article>
         <article class="book" style="--cover: var(--c2)">
           <span class="label">Fix</span>
           <h3>Erase only what you need to</h3>
-          <p>The eraser removes whole strokes or just the part you touch. Draw around your writing to move, resize or duplicate it.</p>
+          <p>The eraser removes whole strokes or just the part you touch. Lasso your writing to move it, resize or recolour it, or turn it into text.</p>
         </article>
         <article class="book" style="--cover: var(--c4)">
           <span class="label">Pages</span>
           <h3>A background for everything</h3>
-          <p>Lined, grid, dotted, staff, Cornell, weekly planner and checklist. Insert, duplicate or delete pages.</p>
+          <p>Plain, lined, grid, dotted, staff, Cornell, weekly planner and checklist. Add, duplicate, reorder or delete pages.</p>
         </article>
         <article class="book" style="--cover: var(--c1)">
           <span class="label">Share</span>
-          <h3>Export and open files</h3>
-          <p>Export a note as a PDF or a PNG image. Open notes and PDFs from the Files app or Finder.</p>
+          <h3>Search and export</h3>
+          <p>Find your notes by what you handwrote, by their text or by their PDFs’ text. Export a note as a PDF or a page as a PNG image.</p>
         </article>
       </div>
     </div>
@@ -212,67 +214,76 @@
       </div>
       <div class="guide">
         <details open>
-          <summary>Getting started</summary>
+          <summary>Organizing your notes</summary>
           <ul>
-            <li>Tap the + button to create a note or a notebook, or to import a PDF or a note.</li>
-            <li>Home shows your recent notes; My Notes, all your notes and folders; Whiteboard is a quick sheet for loose jottings.</li>
-            <li>Tap a note to open it. It saves itself as you write.</li>
+            <li>The + button creates notes, notebooks and folders. A notebook has a cover and one background for all its pages; a note is a loose sheet.</li>
+            <li>Home shows your recent notes; My Notes, all your folders and notes; Favorites, the ones you star. Your folders and tags are listed below.</li>
+            <li>Press and hold a note or folder (or secondary-click on the Mac) to rename, move, favorite, tag or delete it.</li>
+            <li>With Select you can move, tag or delete several at once.</li>
+            <li>The sidebar can shrink to icons with the ‹ button and come back with ›.</li>
+            <li>A note or notebook opens at its last page, so you can carry on where you left off.</li>
           </ul>
         </details>
         <details>
           <summary>Writing and drawing</summary>
           <ul>
-            <li>Pick the pen, highlighter, shape pen or laser pointer. Tap the tool again to change its size and colour.</li>
-            <li>With Apple Pencil, your finger moves and zooms the page and your palm is ignored. Turn on "Draw with finger" to write with your finger.</li>
-            <li>With the shape pen, draw a line, rectangle or circle and misNotas straightens it.</li>
-            <li>Star your favourite pens and colours to keep them at hand.</li>
+            <li>Write with Apple Pencil. To draw with your finger, turn on “Draw with Finger” in the Page menu; otherwise your finger scrolls and zooms.</li>
+            <li>Pick ink, color and width in the editor's palette. With Shapes on, a hand-drawn line, rectangle or circle straightens itself.</li>
+            <li>If the Pencil palette disappears, bring it back with the pencil button in the top bar.</li>
+            <li>With the “A” tool in the palette, what you write with the Pencil turns into text: outside a box it creates a new one, and over a box it writes into it.</li>
+            <li>The zoom window shows part of the page large at the bottom: write there and the area moves on by itself when you reach the edge.</li>
           </ul>
         </details>
         <details>
-          <summary>Erasing, selecting and zooming</summary>
+          <summary>Text</summary>
           <ul>
-            <li>The eraser removes whole strokes or just the part you touch; choose in its options.</li>
-            <li>With Select, draw around strokes and images to move, resize, duplicate or delete them, or save them as a sticker.</li>
-            <li>The zoom window magnifies part of the page so you can write large.</li>
+            <li>With the Text tool, tap the page to create a text box. You can use bold, italics, underline, sizes, colors and lists.</li>
+            <li>Drag the box's border to move it and its handle to change the width.</li>
           </ul>
         </details>
         <details>
-          <summary>Text, images and PDFs</summary>
+          <summary>Lasso and space</summary>
           <ul>
-            <li>Tap the text button, then tap where on the page you want to write.</li>
-            <li>Photo inserts images from Photos or Files. Tap an image to crop it, use it as the page background or delete it.</li>
-            <li>Import a PDF to write on its pages.</li>
+            <li>With the Lasso, draw around strokes, text and images to move them, resize or recolor them, duplicate them or delete them.</li>
+            <li>If you circle handwriting, “Convert to Text” replaces it with a text box in the same place, and “Copy as Text” copies it without touching the note.</li>
+            <li>With Space, drag down from any height to make room: everything below moves down. Drag up to remove space.</li>
           </ul>
         </details>
         <details>
-          <summary>Pages and backgrounds</summary>
+          <summary>Stickers</summary>
           <ul>
-            <li>Writing on the last page adds a blank one at the end.</li>
-            <li>From the note's menu (the three dots) you can insert, duplicate or delete pages and change the background.</li>
-            <li>Choose the background for new notes in Settings.</li>
+            <li>The smiley face button opens the stickers: emoji, marks such as stars, checkboxes and arrows, and labels such as “Done” or “Review”.</li>
+            <li>Tap one and it appears on the page you are viewing, already selected: move it, rotate it or resize it with the Lasso.</li>
           </ul>
         </details>
         <details>
-          <summary>Organising</summary>
+          <summary>Pages, images and PDFs</summary>
           <ul>
-            <li>In My Notes you can create folders and move between them.</li>
-            <li>Press and hold a note to select it. The bottom bar lets you rename it, change its cover, favourite it, tag it, move it, delete it or export it.</li>
-            <li>Tap the star on Home to see only your favourites, and the tags button to see a tag's notes.</li>
+            <li>From the Page menu and “All Pages…” you can add, duplicate, reorder or delete pages and change their background.</li>
+            <li>Backgrounds: plain, lined, grid, dotted, staff, Cornell, weekly planner and checklist.</li>
+            <li>Insert adds images from Photos or Files and pages from a PDF. You can also import a whole PDF as a new note and write on it.</li>
           </ul>
         </details>
         <details>
-          <summary>Syncing with iCloud</summary>
+          <summary>Search</summary>
           <ul>
-            <li>In Settings › Sync, choose an iCloud Drive folder on each device.</li>
-            <li>Changes reach your other devices by themselves. Notes still in the cloud download when you open them.</li>
-            <li>If you change the same note on two devices at once, misNotas keeps both versions and lets you choose.</li>
+            <li>The library search finds notes by name, by handwriting, by typed text and by the text of imported PDFs.</li>
+            <li>Handwriting is recognized on the device itself, without sending anything; the first time it takes a while to finish. Scanned PDFs without a text layer are not searched.</li>
           </ul>
         </details>
         <details>
-          <summary>Sharing and opening files</summary>
+          <summary>iCloud and several devices</summary>
           <ul>
-            <li>Export a note as a PDF or a PNG image file to pass it on.</li>
-            <li>Open notes (.mnt) and PDFs from the Files app or Finder with "Open with" or "Share".</li>
+            <li>If iCloud Drive is on, your notes are stored there and appear on iPad, iPhone and Mac with the same account. You can keep writing offline; it syncs when you're back.</li>
+            <li>By default they go in the misNotas folder in iCloud Drive. In Settings › “Choose Folder…” you can use another folder, as in the previous version; choose the same one on each device.</li>
+            <li>If a note changes on two devices at once, both versions are kept and the app lets you choose which one to keep.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Export and previous notes</summary>
+          <ul>
+            <li>From the editor you can export the whole note as a PDF or the current page as a PNG.</li>
+            <li>To bring in notes from the previous version of misNotas, use + › “Import Previous Notes…”. The original files are not changed.</li>
           </ul>
         </details>
       </div>
@@ -287,7 +298,7 @@
       </div>
       <article class="policy">
         <h3>misNotas privacy policy</h3>
-        <p class="meta">Last updated: 29 October 2026</p>
+        <p class="meta">Last updated: 11 December 2026</p>
         <p class="lead">misNotas is an app for handwritten notes on iPad, iPhone and Mac, developed by Roberto Arias.</p>
         <dl>
           <div>
@@ -296,15 +307,15 @@
           </div>
           <div>
             <dt>Your notes</dt>
-            <dd>They are stored on your device and, if you choose an iCloud Drive folder in Settings › Sync, in your iCloud account. Apple stores them under its own privacy policy. With iCloud Advanced Data Protection turned on, they are end-to-end encrypted.</dd>
+            <dd>They are stored on your device and, if iCloud Drive is on, in your iCloud account (or in the folder you choose in Settings › “Choose Folder…”). Apple stores them under its own privacy policy. With iCloud Advanced Data Protection turned on, they are end-to-end encrypted.</dd>
           </div>
           <div>
-            <dt>Photos and camera</dt>
-            <dd>The app only accesses the photos you pick to insert into a note, and the camera only if you use it to take a photo. Images are stored inside the note.</dd>
+            <dt>Photos</dt>
+            <dd>The app only accesses the photos you pick to insert into a note. Images are stored inside the note.</dd>
           </div>
           <div>
             <dt>Files</dt>
-            <dd>The app only opens the files (notes, PDFs) you pick or open with it from Files or Finder.</dd>
+            <dd>The app only opens the files (images, PDFs, notes from the previous version) you pick to add or import.</dd>
           </div>
           <div>
             <dt>Settings</dt>

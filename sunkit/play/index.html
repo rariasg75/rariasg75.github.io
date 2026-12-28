@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You’re invited to a game of Sunk It!</title>
+<meta name="description" content="Your friend is waiting in their room. Join, place your fleet and sink theirs first.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1553a8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sunk It!">
+<meta property="og:title" content="You’re invited to a game of Sunk It!">
+<meta property="og:description" content="Your friend is waiting in their room. Join, place your fleet and sink theirs first.">
+<meta property="og:image" content="https://rariasg75.github.io/sunkit/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Sunk It! logo next to a battleship under fire">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="invite">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../favicon.svg" alt="">Sunk It!</a>
+</div></header>
+<main>
+  <div class="card">
+    <h1 id="title">Your friend is waiting</h1>
+    <div id="invited" hidden>
+      <div class="code">Room code <strong id="code"></strong></div>
+      <a class="btn" id="open">Join the room</a>
+      <button class="btn blue" type="button" data-copy="#code">Copy the code</button>
+      <p class="get" id="elsewhere" hidden>Sunk It! is a game for iPhone and iPad. Open this link there to join.</p>
+      <ol class="steps">
+        <li>If the game doesn’t open, open Sunk It! yourself.</li>
+        <li>Tap Play with a friend.</li>
+        <li>Type the code and tap Join.</li>
+      </ol>
+    </div>
+    <p id="missing">This link has no valid room code. Ask your friend to send the invitation again, or type their code in the game under Play with a friend.</p>
+    <div class="get">Don’t have the game yet?
+      <div data-store="invite"><span class="soon">Coming soon to the App Store</span></div>
+    </div>
+  </div>
+  <div class="scene"><img src="../art/hero-ship.svg" width="390" height="250" alt=""></div>
+  <svg class="sea" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26q45-24 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0V70H0z" fill="#3fa9f5" stroke="#07193a" stroke-width="4" vector-effect="non-scaling-stroke"/><path d="M0 50q45-20 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0V70H0z" fill="#1b72c4"/></svg>
+</main>
+<script>
+// Same rules as the app: five characters, without I, L, O, 0 or 1.
+const code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[\s-]/g, "");
+if (/^[A-HJKMNP-Z2-9]{5}$/.test(code)) {
+  document.getElementById("code").textContent = code;
+  document.getElementById("open").href = "sunkit://sala/" + code;
+  document.getElementById("invited").hidden = false;
+  document.getElementById("missing").hidden = true;
+  // iPads can say they are Macs, but Macs have no touch screen.
+  const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  document.getElementById("open").hidden = !apple;
+  document.getElementById("elsewhere").hidden = apple;
+} else {
+  document.getElementById("title").textContent = "Room not found";
+}
+</script>
+<script src="../site.js"></script>
+</body>
+</html>

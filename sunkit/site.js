@@ -1,12 +1,12 @@
 /*
-  STORE LINKS
-  When Sunk It! is on the App Store, write its Apple ID (only the digits) in appStoreId.
+  APP STORE
+  The day Sunk It! is on the App Store, change published from false to true.
   Every "Coming soon" label on the site then becomes a download button.
-  testFlight is optional: a public TestFlight link, shown on the invitation page until the app is on the App Store.
+  testFlight is optional: a public TestFlight link, shown on the invitation page until then.
 */
-const SUNK_IT = { appStoreId: "", testFlight: "" };
+const SUNK_IT = { published: false, appStoreId: "6852523148", testFlight: "" };
 
-const storeUrl = SUNK_IT.appStoreId && `https://apps.apple.com/app/id${SUNK_IT.appStoreId}`;
+const storeUrl = SUNK_IT.published && `https://apps.apple.com/app/id${SUNK_IT.appStoreId}`;
 for (const place of document.querySelectorAll("[data-store]")) {
   const url = storeUrl || (place.dataset.store === "invite" && SUNK_IT.testFlight);
   if (!url) continue;

@@ -4,7 +4,7 @@
   Every "Coming soon" label on the site then becomes a download button.
   testFlight is optional: a public TestFlight link, shown on the invitation page until then.
 */
-const SUNK_IT = { published: false, appStoreId: "6852523148", testFlight: "" };
+const SUNK_IT = { published: true, appStoreId: "6852523148", testFlight: "" };
 
 const storeUrl = SUNK_IT.published && `https://apps.apple.com/app/id${SUNK_IT.appStoreId}`;
 for (const place of document.querySelectorAll("[data-store]")) {

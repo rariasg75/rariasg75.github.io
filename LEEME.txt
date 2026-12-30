@@ -1,0 +1,11 @@
+CÓMO PUBLICAR
+Sube a la raíz de rariasg75.github.io: index.html, la carpeta assets y la carpeta contenido.
+Cada texto tiene versión es (español) y en (inglés). Las webs de WAYF, Sunk It!, misNotas y MyMusic no se tocan.
+El index.html nuevo sustituye al actual (la web de WAYF sigue en WAYF/wayf.html). No borres nada más.
+
+CÓMO COMPLETAR
+  contenido/perfil.js     datos, experiencia y formación
+  contenido/proyectos.js  proyectos
+  contenido/blog.js       entradas del blog
+Puedes editarlos desde github.com (icono del lápiz). Los cambios tardan uno o dos minutos en verse.
+Si la web sale en blanco tras editar, casi siempre falta una coma o una comilla.

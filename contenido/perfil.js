@@ -6,8 +6,8 @@ const PERFIL = {
   ubicacion: { es: "Área metropolitana de Madrid", en: "Greater Madrid Metropolitan Area" },
   foto: "assets/foto.jpg",
   resumen: [
-    { es: "Apasionado de la tecnología y en constante aprendizaje para trabajar en proyectos estimulantes que, con un poco de suerte, ayuden a cambiar el mundo a mejor.", en: "Passionate about technology and constantly learning so I can work on exciting projects and, with a bit of luck, help change the world for the better." },
-    { es: "Más de 20 años en los sectores financiero y asegurador, desde la digitalización documental y el PLM hasta dirigir el desarrollo de negocio internacional en Indra y Minsait.", en: "Over 20 years in the financial and insurance sectors, from document imaging and PLM consultancy to leading international business development at Indra and Minsait." }
+    { es: "Apasionado de la tecnología y en constante aprendizaje para trabajar en proyectos de transformación que, con un poco de suerte, ayuden a cambiar el mundo a mejor.", en: "Passionate about technology and constantly learning so I can work on exciting projects and, with a bit of luck, help change the world for the better." },
+    { es: "Más de 20 años en sectores como Banca y Seguros, Industria, Energía..., desde la digitalización documental y PLM hasta dirigir el desarrollo de negocio internacional en SSFF en Indra y Minsait.", en: "Over 20 years of experience across sectors such as Banking and Insurance, Industry, and Energy—ranging, from document imaging and PLM consultancy to leading international business development at Indra and Minsait." }
   ],
   linkedin: "https://www.linkedin.com/in/rariasg",
   correo: "rariasg@outlook.com",

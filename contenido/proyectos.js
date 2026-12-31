@@ -1,5 +1,5 @@
 // TUS PROYECTOS. visible: false los oculta.
-const ENTRADA_PROYECTOS = { es: "Lo que construyo por mi cuenta.", en: "Things I build on my own." };
+const ENTRADA_PROYECTOS = { es: "Proyectos que construyo en mi tiempo libre por pura curiosidad, por el placer de aprender y para echar una mano en causas que me importan.", en: "Projects I build in my spare time out of pure curiosity, for the love of learning, and to give back to causes I care about." };
 const PROYECTOS = [
   { nombre: "NeoNatura", visible: true, icono: "assets/neonatura.svg", color: "#1f8a5b",
     tipo: { es: "Plataforma web", en: "Web platform" },

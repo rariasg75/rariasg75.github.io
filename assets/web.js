@@ -1,10 +1,10 @@
 // Motor de la web. Los textos se cambian en la carpeta "contenido".
 const UI = {
-  es: { perfil: "Perfil", proyectos: "Proyectos", blog: "Blog", hola: "Hola, soy", contactar: "Escríbeme", camino: "Mi recorrido", pista: "Pulsa una etapa para ver el detalle.", hoy: "Hoy",
+  es: { perfil: "Perfil", proyectos: "Proyectos", blog: "Blog", hola: " ", contactar: "Escríbeme", camino: "Mi recorrido", pista: "Pulsa una etapa para ver el detalle.", hoy: "Hoy",
         exp: "Experiencia", form: "Formación", cert: "Certificaciones", premios: "Premios", idiomas: "Idiomas", areas: "Especialidades", actual: "actualidad",
         titProy: "Proyectos personales", volver: "Volver al blog", vacio: "Todavía no hay entradas. La primera llegará pronto.", foto: "Foto de ",
         meses: ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"] },
-  en: { perfil: "About", proyectos: "Projects", blog: "Blog", hola: "Hi, I'm", contactar: "Email me", camino: "My journey", pista: "Tap a stage to see the details.", hoy: "Today",
+  en: { perfil: "About", proyectos: "Projects", blog: "Blog", hola: " ", contactar: "Email me", camino: "My journey", pista: "Tap a stage to see the details.", hoy: "Today",
         exp: "Experience", form: "Education", cert: "Certifications", premios: "Awards", idiomas: "Languages", areas: "Areas of expertise", actual: "present",
         titProy: "Personal projects", volver: "Back to the blog", vacio: "No posts yet. The first one is coming soon.", foto: "Photo of ",
         meses: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] }
